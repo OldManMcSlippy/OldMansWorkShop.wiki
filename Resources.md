@@ -5,3 +5,5 @@ https://townhall.com/columnists/johnhawkins/2012/04/03/5-reasons-liberals-are-su
 https://www.thewayofmeditation.com.au/scientific-evidence-mass-meditation-can-reduce-war-and-terrorism/
 
 https://www.thewayofmeditation.com.au/scientific-evidence-mass-meditation-can-reduce-war-and-terrorism/
+
+https://www.merriam-webster.com/dictionary/phratry
